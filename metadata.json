@@ -1,0 +1,9 @@
+{
+  "name": "AgriVerse AI",
+  "description": "A world-class global farming assistant powered by Gemini 3, providing weather-based intelligence, crop disease detection, and emergency voice support.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
